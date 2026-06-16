@@ -1,8 +1,0 @@
-# Python 3.12 required — Python 3.13+ is not yet supported by networkx/pymatgen
-# Create venv: /opt/homebrew/opt/python@3.12/bin/python3.12 -m venv .venv
-mp-api>=0.41.2
-pymatgen>=2024.1.1
-anthropic>=0.40.0
-python-dotenv>=1.0.0
-mcp>=1.0.0
-emmet-core>=0.84.0

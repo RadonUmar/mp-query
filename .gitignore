@@ -1,9 +1,0 @@
-node_modules
-dist
-.env
-.env.*
-*.log
-.DS_Store
-mp-query/.venv
-mp-query/__pycache__
-mp-query/mp_query/__pycache__
